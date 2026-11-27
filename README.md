@@ -27,4 +27,4 @@ Paper trading only: no real funds, no wallet, no network, no clock, no unseeded 
 node cli/makefun.mjs grade-local --kit <kit> --bot . --driver process --worktree
 ```
 
-Dev-window result (local process driver): net PnL −0.29 SOL, Sharpe (hourly) −0.41, 180 round trips over 105 coins, max drawdown 3.6%.
+Dev-window result (local process driver): net PnL −0.71 SOL, Sharpe (hourly) −0.33, 176 round trips over 105 coins, max drawdown 8.4%.
